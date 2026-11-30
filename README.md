@@ -62,6 +62,7 @@ For **OCI**, install `python -m pip install -c constraints.txt -e '.[oci,dev]'`,
 
 ### Engineering guide
 
+- [Interview guide · 40 questions and answers with code references](docs/interview-guide.md)
 - [Technical design, architecture diagram and phased roadmap](docs/design.md)
 - [Simulator semantics and limitations](docs/simulation.md)
 - [REST lifecycle, examples and MCP client setup](docs/api.md)
