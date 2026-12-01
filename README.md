@@ -4,7 +4,11 @@ FutureStack is a workbench for testing software architecture decisions. Give it 
 
 [Architecture diagram](docs/design.md#system-boundaries) · [Ticketing experiment](#reproduce-the-ticketing-experiment) · [Evaluation results](evaluation/README.md) · [Run locally](#try-the-local-demo)
 
+## Demo preview
+
 ![The architecture workbench showing the ticketing dependency graph, simulated failure path and impact analysis](docs/workbench.png)
+
+Ticketing dependency graph with the selected month-12 simulation, request failures and latency. [Desktop and mobile gallery](docs/screenshots.md).
 
 ## Reproduce the ticketing experiment
 
