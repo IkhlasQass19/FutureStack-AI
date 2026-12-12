@@ -168,8 +168,16 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--cases", type=Path, default=Path(__file__).with_name("cases.json"))
     p.add_argument("--output", type=Path, default=Path("results.json"))
+    p.add_argument("--case", action="append", help="Evaluate only this case ID. Repeat to select multiple cases.")
     args = p.parse_args()
-    rows = evaluate(json.loads(args.cases.read_text()), Settings())
+    cases = json.loads(args.cases.read_text(encoding="utf-8"))
+    if args.case:
+        selected = set(args.case)
+        unknown = selected - {case["id"] for case in cases}
+        if unknown:
+            p.error(f"unknown case IDs: {', '.join(sorted(unknown))}")
+        cases = [case for case in cases if case["id"] in selected]
+    rows = evaluate(cases, Settings())
     args.output.write_text(json.dumps(rows, indent=2) + "\n")
     print(f"{len(rows)} paired-mode observations written to {args.output}")
     if any(r["status"] != "ok" for r in rows):
