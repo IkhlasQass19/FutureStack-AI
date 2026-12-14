@@ -1,7 +1,5 @@
 # FutureStack AI
 
-[2027 roadmap](ROADMAP.md)
-
 FutureStack is a workbench for testing software architecture decisions. Give it a brief, review a proposed dependency graph, and replay the same workload against two versions. LangGraph coordinates the design review. SimPy models request queues, latency and failures under explicit capacity assumptions.
 
 [Architecture diagram](docs/design.md#system-boundaries) · [Ticketing experiment](#reproduce-the-ticketing-experiment) · [Evaluation results](evaluation/README.md) · [Run locally](#try-the-local-demo)
